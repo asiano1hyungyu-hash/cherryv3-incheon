@@ -20,7 +20,7 @@ export const Header: React.FC<HeaderProps> = ({ data }) => {
 
   const navLinks = [
     { name: '프로그램', href: '#courses' },
-    { name: '플랙스홈타이 소개', href: '#about' },
+    { name: '플랙스테라피 소개', href: '#about' },
     { name: '차별점', href: '#why' },
     { name: '이용방법', href: '#process' },
     { name: `${data.cityKo} 방문지역`, href: '#locations' },
@@ -45,7 +45,7 @@ export const Header: React.FC<HeaderProps> = ({ data }) => {
           </div>
           <div className="flex flex-col">
             <span className="text-lg font-bold tracking-tight text-white group-hover:text-rose-400 transition-colors font-sans">
-              플랙스홈타이
+              플랙스테라피
             </span>
             <span className="text-[11px] text-zinc-400 tracking-tight font-medium">
               {data.cityKo} 프리미엄 1:1 홈케어
