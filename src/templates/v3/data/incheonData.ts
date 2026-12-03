@@ -5,7 +5,7 @@ export const incheonData: RegionData = {
   cityKo: '인천',
   cityEn: 'Incheon',
   mainKeyword: '인천출장마사지',
-  pageTitle: '인천출장마사지 플랙스테라피 | 24시 후불제 프리미엄 홈케어',
+  pageTitle: '플랙스테라피 | 24시 후불제 프리미엄 홈케어',
   metaDescription: '인천출장마사지 1등 플랙스테라피. 송도·청라·영종·부평·구월·주안·검단 등 인천 전지역 30분 내외 신속 방문. 100% 안심 후불제, 24시간 연중무휴 전화·문자·카카오톡 간편 예약 문의.',
   canonicalUrl: 'https://flexincheon.netlify.app/',
   domain: 'https://flexincheon.netlify.app',
